@@ -1,2 +1,7 @@
-# Cadastro_Series_CRUD
-Cadastro de series da DIO em CRUD
+# Cadastro de Séries (CRUD)
+
+Aplicação de console para cadastro de séries com operações de criar, listar, atualizar e excluir (CRUD), feita em C#/.NET.
+
+## Autor
+
+Maciel Alves — projeto de estudo (DIO)
